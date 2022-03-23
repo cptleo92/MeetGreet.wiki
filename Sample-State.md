@@ -1,4 +1,4 @@
-```json
+```js
 {
   entities: {
     users: {
@@ -10,8 +10,8 @@
         birthdate: 02/02/88,
         description: "New to the city and love sports!",
         email: "joe@schmoe.com",
-        password_digest: [HIDDEN],
-        session_token: [HIDDEN]
+        password_digest: "", // HIDDEN
+        session_token: "" // HIDDEN
       },
       2: {
         id: 2,
@@ -162,9 +162,12 @@
   ui: {
     loading: false,
     filters: {
-      online: false,
-      location: "NYC",
-      search: "food times square"
+      type: EVENTS/GROUPS // different search pages 
+      search: {
+        query: "food times square",
+        location: "NYC",
+        startDay: "Thursday"
+      }      
     }
   }
 
