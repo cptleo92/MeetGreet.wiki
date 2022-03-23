@@ -26,7 +26,7 @@ Note: all tables will have timestamps (created at, updated at)
 | id | integer | not null, primary key |
 | title | string | not null, unique |
 | public | boolean | not null, default: true|
-| location | string | not null |
+| location | string | 
 | city | string | 
 | state | string | 
 | country | string | 
