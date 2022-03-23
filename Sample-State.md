@@ -10,8 +10,8 @@
         birthdate: 02/02/88,
         description: "New to the city and love sports!",
         email: "joe@schmoe.com",
-        password_digest: "", // HIDDEN
-        session_token: "" // HIDDEN
+        password_digest: [HIDDEN]
+        session_token: [HIDDEN]
       },
       2: {
         id: 2,
