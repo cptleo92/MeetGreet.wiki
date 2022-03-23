@@ -157,7 +157,12 @@
     currentUserId: null
   },
   errors: {
-    ["Password is too short", "Email can't be blank"]
+    session: {
+      ["Invalid credentials"]
+    },
+    users: {
+      ["Password can't be blank", "Email is already taken"]
+    }
   },
   ui: {
     loading: false,
