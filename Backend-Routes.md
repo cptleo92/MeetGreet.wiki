@@ -19,9 +19,7 @@
 
 ## `events`
 * `GET /api/events` - Returns all events (filtered if applicable)
-* `GET /api/groups/events` - Return all events belonging to a group
 * `GET /api/events/:id` - Returns single event with param of :id
-* `POST /api/groups/:id/events/` - Create a new event under a group
 * `DELETE /api/events/:id` - Delete event with param :id
 * `PATCH /api/events/:id` - Update event info
 
@@ -29,8 +27,7 @@
 * `GET /api/posts/:id` - Return a post
 * `DELETE /api/posts/:id` - Delete a post
 * `PATCH /api/posts/:id` - Edit a post
-* `POST /api/groups/:id/posts` - Create a post under a group
-* `POST /api/events/:id/posts` - Create a post under an event
+* `POST /api/posts` - Create a post 
 
 ## `topics`
 * `GET /api/topics` - Return all topics
