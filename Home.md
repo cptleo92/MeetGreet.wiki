@@ -4,6 +4,6 @@ Welcome to the MeetGreet wiki!
 
 * [MVP List](https://github.com/cptleo92/MeetGreet/wiki/MVP-List)
 * [Schema](https://github.com/cptleo92/MeetGreet/wiki/Schema)
-* Sample State
+* [Sample State](https://github.com/cptleo92/MeetGreet/wiki/Sample-State)
 * Frontend routes and components
 * Backend routes 
