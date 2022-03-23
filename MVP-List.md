@@ -15,12 +15,12 @@ MeetGreet is a clone of the popular event organization website, Meetup. MeetGree
 
 ### 4. Groups 
 * Users can be members of groups. 
-* Groups can have hosts. Only a host may create an event for the group.
+* Groups can have organizers. Only an organizer may create an event for the group.
 * Groups can have its own posts, as well as photos. 
 
 ### 5. Profile and feed
 * Users have a public profile
-* A logged in user will be shown a feed of events from their groups, as well as some suggested events based on their interests
+* A logged in user will be shown a feed of events from their groups
 
 ### 6. Search
 * Users can search for groups and events. Searches can be filtered. 
