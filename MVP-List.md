@@ -1,5 +1,3 @@
-# MVP List
-
 MeetGreet is a clone of the popular event organization website, Meetup. MeetGreet lets users find groups and join/host events, as well as communicate with each other by posting on event-specific pages or direct messaging.
 
 ### 1. Host on Heroku
