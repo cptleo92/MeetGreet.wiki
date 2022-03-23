@@ -5,7 +5,6 @@ MeetGreet is a clone of the popular event organization website, Meetup. MeetGree
 ### 1. Host on Heroku
 ### 2. User functionality: account creation, authentication, login
 * Users can sign up, log in, and log out. A demo account can be used to quickly login. 
-* Users can directly message another user
 * Users can only perform certain actions while logged in, ex. joining an event, hosting an event, writing a post, etc. 
 
 ### 3. Events information and user interaction
