@@ -42,13 +42,13 @@ Note: all tables will have timestamps (created at, updated at)
 |Name | Data Type | Details |
 |-----|-----------|---------|
 | id | integer | not null, primary key |
-| user_id | integer | not null, foreign key |
+| member_id | integer | not null, foreign key |
 | group_id | integer | not null, foreign key |
 | organizer | boolean | not null, default: false |
 * join table for users, groups
 * belongs to user
 * belongs to group
-* index on user_id, group_id, unique: true
+* index on member_id, group_id, unique: true
 
 ## `events`
 |Name | Data Type | Details |
@@ -76,12 +76,12 @@ Note: all tables will have timestamps (created at, updated at)
 |Name | Data Type | Details |
 |-----|-----------|---------|
 | id | integer | not null, primary key |
-| user_id | integer | not null, foreign key |
+| attendee_id | integer | not null, foreign key |
 | event_id | integer | not null, foreign key |
 * join table for users, events
 * belongs to user
 * belongs to event
-* index on user_id, event_id, unique: true
+* index on attendee_id, event_id, unique: true
 
 ## `topics`
 |Name | Data Type | Details |
